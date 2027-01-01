@@ -1,0 +1,24 @@
+'''
+python interact with files by the help of built-in function open()
+
+#file path
+it is a string that specifies the location of a file on the computer.
+# parts
+    folder path: the file folder location on the file system
+    file name:actual name of the file
+    extension: end of the file pre-pended with (.)
+    
+by importing os in python files can be acessed from the local directory
+
+
+types of files:
+    text files
+    binary files -> those files which needs some another files to read. eg. jpg, audio, pdf mp3, mp4 files( we can read but cannot modify it) etc.
+    
+functions
+    open()
+    read()
+    close()
+    write()
+
+'''
